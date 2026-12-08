@@ -1,5 +1,7 @@
 /.eldev
 /Eldev-local
+markdown-xwidget-autoloads.el
+*.elc
 
 # AI
 /.agent-shell/

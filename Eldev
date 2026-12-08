@@ -5,3 +5,7 @@
 (eldev-use-plugin 'autoloads)
 
 (setf eldev-release-allowed-branch "main")
+
+;; Don't lint the example configs under doc/.
+(setf eldev-lint-ignored-fileset
+      `(:or ,eldev-lint-ignored-fileset "./doc/"))
