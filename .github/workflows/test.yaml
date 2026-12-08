@@ -30,6 +30,11 @@ jobs:
     - name: Install Eldev
       uses: emacs-eldev/setup-eldev@v1
 
+    - name: Run tests
+      run: |
+        eldev -vT compile --warnings-as-errors
+        eldev -vT test
+
     - name: Lint
       run: |
         eldev -T lint

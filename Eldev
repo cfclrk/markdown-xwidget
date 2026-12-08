@@ -6,6 +6,6 @@
 
 (setf eldev-release-allowed-branch "main")
 
-;; Don't lint the example configs under doc/.
-(setf eldev-lint-ignored-fileset
-      `(:or ,eldev-lint-ignored-fileset "./doc/"))
+;; The example configs under doc/ are user init files, not part of the
+;; package. Keep them out of compiling, linting, and packaging.
+(setf eldev-standard-excludes `(:or ,eldev-standard-excludes "./doc/"))
