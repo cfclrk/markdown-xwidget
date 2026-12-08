@@ -2,7 +2,7 @@
 
 ;; Author: Chris Clark <cfclrk@gmail.com>
 ;; Version: 0.1
-;; Package-Requires: ((emacs "26.1") (markdown-mode "2.5") (f "0.20.0") (ht "2.4") (mustache "0.24"))
+;; Package-Requires: ((emacs "30.2") (markdown-mode "2.5") (f "0.20.0") (ht "2.4") (mustache "0.24"))
 ;; Keywords: convenience tools
 ;; URL: https://github.com/cfclrk/markdown-xwidget
 
