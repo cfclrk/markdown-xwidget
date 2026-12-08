@@ -45,9 +45,9 @@
   :prefix "markdown-xwidget-")
 
 (defcustom markdown-xwidget-github-theme
-  (if (frame-parameter nil 'background-mode)
-    "dark"
-  "light")
+  (if (eq (frame-parameter nil 'background-mode) 'dark)
+      "dark"
+    "light")
   "The GitHub CSS theme to use."
   :type '(choice
           (const "light")
