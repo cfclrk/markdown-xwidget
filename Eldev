@@ -1,5 +1,7 @@
-; -*- mode: emacs-lisp; lexical-binding: t -*-
+;; -*- mode: emacs-lisp; lexical-binding: t -*-
 
 (eldev-use-package-archive 'melpa)
 
 (eldev-use-plugin 'autoloads)
+
+(setf eldev-release-allowed-branch "main")

@@ -1,3 +1,5 @@
-.agent-shell
 /.eldev
 /Eldev-local
+
+# AI
+/.agent-shell/
