@@ -174,6 +174,16 @@ Default value: `"default"`
 
 ## Development
 
+This project uses [Eldev][].
+
+```shell
+eldev test
+eldev compile --warnings-as-errors
+eldev lint
+```
+
+[Eldev]: https://github.com/emacs-eldev/eldev
+
 ### Update highlight.js, mermaid, and mathjax
 
 This project includes Javascript and CSS resources for highlight.js, mermaid,
