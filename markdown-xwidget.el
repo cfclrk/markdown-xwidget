@@ -143,17 +143,19 @@ the markdown file."
           (url-encode-url
            (concat "file://" (expand-file-name default-directory)))))
 
-(defun markdown-xwidget--render (file)
+(defun markdown-xwidget--write-html (file)
   "Render the current markdown buffer to a standalone HTML FILE.
 The `markdown-mode' variables that control rendering are bound only
 while rendering, so no buffer's settings are changed."
-  (let ((css-paths (list (markdown-xwidget-github-css-path
-                          markdown-xwidget-github-theme)
-                         (markdown-xwidget-highlightjs-css-path
-                          markdown-xwidget-code-block-theme)))
-        (header (concat (markdown-xwidget--base-tag)
-                        (markdown-xwidget-header-html
-                         markdown-xwidget-mermaid-theme)))
+  (let ((css-paths (list
+                    (markdown-xwidget-github-css-path
+                     markdown-xwidget-github-theme)
+
+                    (markdown-xwidget-highlightjs-css-path
+                     markdown-xwidget-code-block-theme)))
+        (header (concat
+                 (markdown-xwidget--base-tag)
+                 (markdown-xwidget-header-html markdown-xwidget-mermaid-theme)))
         (title (file-name-nondirectory buffer-file-name))
         (output (generate-new-buffer " *markdown-xwidget-output*" t)))
     (unwind-protect
@@ -195,7 +197,7 @@ Create the preview buffer if there is no live one."
 
 (defun markdown-xwidget--refresh ()
   "Re-render this buffer and update its preview."
-  (markdown-xwidget--render markdown-xwidget--html-file)
+  (markdown-xwidget--write-html markdown-xwidget--html-file)
   (markdown-xwidget--show markdown-xwidget--html-file))
 
 (defun markdown-xwidget--after-save ()
