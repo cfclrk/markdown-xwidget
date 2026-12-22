@@ -114,11 +114,11 @@ project."
   "Return the absolute path to the highlight.js THEME-NAME file."
   (markdown-xwidget-resource (concat "highlight_css/" theme-name ".css")))
 
-;;;; markdown-xwidgethtml-header-content
+;;;; markdown-xhtml-header-content
 
 (defun markdown-xwidget-header-html (mermaid-theme)
   "Return header HTML with all js and MERMAID-THEME templated in.
-Meant for use with `markdown-xtml-header-content'."
+Meant for use with `markdown-xhtml-header-content'."
   (let ((context
          (ht ("highlight-js"  (markdown-xwidget-resource "highlight.min.js"))
              ("mermaid-js"    (markdown-xwidget-resource "mermaid.min.js"))
